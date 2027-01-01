@@ -2,7 +2,7 @@
 layout: page
 title: Logistics Analysis & Dashboard
 description: SQL-driven exploratory data analysis and Tableau dashboard for food delivery operations.
-img: https://raw.githubusercontent.com/arakhia/Logiticts-Delivery-Dataset/main/Docs/Images/Logistics_Dashboard_Mockup.png
+img: #https://raw.githubusercontent.com/arakhia/Logiticts-Delivery-Dataset/main/Docs/Images/Logistics_Dashboard_Mockup.png
 importance: 2
 category: Projects
 ---
